@@ -1,4 +1,4 @@
-# Procesamiento Digital de Señales - Facultad de Ingeniería, UNAM
+# Procesamiento Digital de Señales 
 
 Este repositorio contiene material de estudio para el curso de Procesamiento Digital de Señales.
 
