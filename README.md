@@ -1,4 +1,4 @@
-# Procesamiento Digital de Señales - Facultad de Ingeniería, UNAM
+# Procesamiento Digital de Señales
 
 Este repositorio contiene material de estudio para el curso de Procesamiento Digital de Señales.
 
@@ -18,3 +18,7 @@ A continuación se listan los temas que se abordarán durante el semestre:
 5.  **Transformada Z:** Análisis de señales y sistemas discretos.
 6.  **Filtros Digitales:** Diseño y implementación de filtros FIR (Finite Impulse Response) e IIR (Infinite Impulse Response).
 7.  **Aplicaciones de PDS:** Ejemplos prácticos del Procesamiento Digital de Señales en diversas áreas.
+
+## **Links: **
+* https://www.ingenieria.unam.mx/programas_academicos/licenciatura/Electrica_Electronica/Electronica/procesamiento_digital_de_senales.pdf
+* https://github.com/AllenDowney/ThinkDSP
