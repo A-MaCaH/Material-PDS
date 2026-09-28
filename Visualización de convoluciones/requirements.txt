@@ -1,0 +1,11 @@
+streamlit>=1.50
+numpy
+scipy
+scikit-image
+matplotlib
+pandas
+pillow
+soundfile
+streamlit-webrtc
+av
+pytest
